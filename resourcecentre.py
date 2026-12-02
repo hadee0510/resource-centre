@@ -35,8 +35,7 @@ def menu():
         x = int(input("Enter your choice >"))
         if not 0 <= x <= 5:
             print("Invalid choice, please enter again.\n")
-            
-        return x
+    return x
 
 
 def go():
